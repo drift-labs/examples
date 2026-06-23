@@ -1332,7 +1332,7 @@ checksum = "77c90badedccf4105eca100756a0b1289e191f6fcbdadd3cee1d2f614f97da8f"
 [[package]]
 name = "drift-idl-gen"
 version = "0.2.0"
-source = "git+https://github.com/drift-labs/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
+source = "git+https://github.com/velocity-exchange/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1345,7 +1345,7 @@ dependencies = [
 [[package]]
 name = "drift-pubsub-client"
 version = "0.1.1"
-source = "git+https://github.com/drift-labs/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
+source = "git+https://github.com/velocity-exchange/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
 dependencies = [
  "futures-util",
  "gjson",
@@ -1365,7 +1365,7 @@ dependencies = [
 [[package]]
 name = "drift-rs"
 version = "1.0.0-alpha.16"
-source = "git+https://github.com/drift-labs/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
+source = "git+https://github.com/velocity-exchange/drift-rs?tag=v1.0.0-alpha.16#3785554f055be6ac5bb9ea4a296899d49817b70c"
 dependencies = [
  "abi_stable",
  "ahash 0.8.12",
